@@ -6,7 +6,7 @@ client = genai.Client()  # reads GEMINI_API_KEY for you
 
 response = client.models.generate_content(
     model="gemini-3.8-flash",
-    contents="Explain how to set evals?",   # your question, as a string
+    contents="Explain how to set guardrails?",   # your question, as a string
 )
 
 print(response.text)          # hint: the reply's text is an attribute of response
